@@ -2,6 +2,26 @@
 
 Un projet web dynamique moderne utilisant React, Node.js, TypeScript et une base de données.
 
+## 📸 Aperçu de l'Application
+
+### 🏠 Page d'Accueil
+![Page d'Accueil](cap/screencapture-localhost-3000-2025-10-15-00_31_35.png)
+
+### 🔐 Authentification
+![Page de Connexion](cap/screencapture-localhost-3000-login-2025-10-15-00_32_02.png)
+![Page d'Inscription](cap/screencapture-localhost-3000-register-2025-10-15-00_32_11.png)
+
+### 📊 Tableau de Bord
+![Tableau de Bord](cap/screencapture-localhost-3000-dashboard-2025-10-15-00_32_41.png)
+
+### 📰 Gestion des Articles
+![Liste des Articles](cap/screencapture-localhost-3000-articles-2025-10-15-00_31_49.png)
+![Création d'Article](cap/screencapture-localhost-3000-create-article-2025-10-15-00_33_00.png)
+![Détail d'Article](cap/screencapture-localhost-3000-articles-68eedc83e09868604171f04b-2025-10-15-00_33_38.png)
+
+### 👤 Profil Utilisateur
+![Profil Utilisateur](cap/screencapture-localhost-3000-profile-2025-10-15-00_33_20.png)
+
 ## 🚀 Fonctionnalités
 
 - **Frontend moderne** : React 18 avec TypeScript
