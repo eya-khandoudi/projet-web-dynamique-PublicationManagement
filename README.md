@@ -22,6 +22,9 @@ Un projet web dynamique moderne utilisant React, Node.js, TypeScript et une base
 ### 👤 Profil Utilisateur
 ![Profil Utilisateur](cap/screencapture-localhost-3000-profile-2025-10-15-00_33_20.png)
 
+### 👑 Interface d'Administration
+![Profil Administrateur](cap/profilAdmin.png)
+
 ## 🚀 Fonctionnalités
 
 - **Frontend moderne** : React 18 avec TypeScript
